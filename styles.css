@@ -1303,13 +1303,6 @@ body.dark-theme .moon-icon { display: none; }
   background: var(--bg-canvas);
 }
 
-.faq-subtitle {
-  text-align: center;
-  color: var(--text-muted);
-  margin-top: -38px;
-  margin-bottom: 50px;
-  font-size: 16px;
-}
 
 .faq-accordion {
   max-width: 760px;
