@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramos Transportation | Elite NEMT & Workers' Comp Rides</title>
+  <meta name="description" content="Premium non-emergency medical transportation (NEMT) for injured workers. Real-time dispatch, workers' compensation ready, ADA accessible, and attorney support.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Ramos Transportation Home">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5">
+          <circle cx="16" cy="16" r="13" />
+          <path d="M12 16h8M16 12v8" stroke-linecap="round"/>
+          <path d="M7 16l3-3 3 3-3 3zm12 0l3-3 3 3-3 3z" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-title">RAMOS</span>
+        <span class="brand-sub">Transportation</span>
+      </div>
+    </a>
+    
+    <nav class="desktop-nav" aria-label="Primary Navigation">
+      <a href="#services">Services</a>
+      <a href="#who">Who We Serve</a>
+      <a href="#dispatch-sim">Live Dispatch</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    
+    <div class="header-actions">
+      <!-- Theme Switcher -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.72" x2="5.64" y2="18.3"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      
+      <a class="phone-link" href="tel:+18884636882" aria-label="Call Us: 888-463-6882">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <span>(888) 463-6882</span>
+      </a>
+      <a class="button button-primary" href="#book" data-scroll-target="book">Book Ride</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="hero-badge">Workers' Comp Approved NEMT Partner</span>
+          <h1>Dignified Medical Transportation For Recovery In Motion</h1>
+          <p>We provide professional, claim-ready, and highly-coordinated non-emergency medical rides. Designed for injured workers, case managers, and claim representatives.</p>
+          
+          <div class="hero-features">
+            <div class="hero-feature">
+              <span class="feature-icon">✓</span>
+              <span>Spanish-Speaking Drivers</span>
+            </div>
+            <div class="hero-feature">
+              <span class="feature-icon">✓</span>
+              <span>ADA Wheelchair Accessible</span>
+            </div>
+            <div class="hero-feature">
+              <span class="feature-icon">✓</span>
+              <span>Full Claim Documentation</span>
+            </div>
+          </div>
+          
+          <div class="hero-actions">
+            <a class="button button-primary button-lg" href="#book">Book Transport Now</a>
+            <a class="button button-secondary button-lg" href="#dispatch-sim">See Live Dispatch Demo</a>
+          </div>
+        </div>
+        <div class="hero-media-wrapper">
+          <div class="hero-media-backdrop"></div>
+          <div class="hero-media-container">
+            <img src="assets/hero-nemt.png" alt="Driver welcoming passenger into a silver luxury electric SUV parked outside Ascent Medical Group" class="hero-image" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="book" aria-labelledby="booking-section-title">
+      <div class="section-container">
+        <form class="booking-form-card" id="bookingForm">
+          <div class="booking-header">
+            <div class="booking-header-text">
+              <h2 id="booking-section-title">Request Transportation</h2>
+              <p>Choose your booking type, specify details, and instantly estimate the trip cost.</p>
+            </div>
+            
+            <div class="estimator-display">
+              <span class="estimator-label">Estimated Fare</span>
+              <span class="estimator-value" id="estimateValue">$95</span>
+            </div>
+          </div>
+
+          <!-- Booking Tabs -->
+          <div class="booking-tabs" role="tablist" aria-label="Booking categories">
+            <button class="booking-tab active" type="button" role="tab" aria-selected="true" aria-controls="wc-fields" id="tab-wc" data-payer="Bill workers' comp case">
+              Workers' Comp Case
+            </button>
+            <button class="booking-tab" type="button" role="tab" aria-selected="false" aria-controls="private-fields" id="tab-private" data-payer="Private pay now">
+              Private / Commercial
+            </button>
+          </div>
+          
+          <!-- Hidden payer field synchronized with tabs -->
+          <input type="hidden" name="payer" id="payer" value="Bill workers' comp case">
+
+          <!-- Core Booking Grid -->
+          <div class="booking-grid">
+            <div class="form-group field-pickup">
+              <label for="input-pickup">Pickup Address</label>
+              <div class="input-wrapper">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <input id="input-pickup" name="pickup" autocomplete="street-address" required placeholder="Home, clinic, or airport address">
+              </div>
+            </div>
+
+            <div class="form-group field-dropoff">
+              <label for="input-dropoff">Drop-off Address</label>
+              <div class="input-wrapper">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <input id="input-dropoff" name="dropoff" required placeholder="Destination medical facility or clinic address">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="input-date">Appointment Date</label>
+              <div class="input-wrapper">
+                <input id="input-date" type="date" name="date" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="input-time">Pickup Time</label>
+              <div class="input-wrapper">
+                <input id="input-time" type="time" name="time" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="input-phone">Phone Number</label>
+              <div class="input-wrapper">
+                <input id="input-phone" type="tel" name="phone" autocomplete="tel" required placeholder="(555) 000-0000">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="input-email">Email Address</label>
+              <div class="input-wrapper">
+                <input id="input-email" type="email" name="email" autocomplete="email" placeholder="name@example.com">
+              </div>
+            </div>
+          </div>
+
+          <!-- Premium Service Selector Cards -->
+          <div class="service-selector-container">
+            <span class="field-title">Select Transportation Service Type</span>
+            
+            <input type="hidden" name="service" id="selectedService" value="Medical appointment ride">
+            
+            <div class="service-cards-grid">
+              <button type="button" class="service-card" data-service="Ride only: standard curb-to-curb" data-price="95">
+                <div class="service-card-icon">🚗</div>
+                <div class="service-card-info">
+                  <h3>Curb-to-Curb</h3>
+                  <p>Standard NEMT ride. Patient boards independently.</p>
+                </div>
+              </button>
+              
+              <button type="button" class="service-card" data-service="Ride only: door-to-door assistance" data-price="125">
+                <div class="service-card-icon">🏠</div>
+                <div class="service-card-info">
+                  <h3>Door-to-Door</h3>
+                  <p>Driver assists patient from inside the home threshold.</p>
+                </div>
+              </button>
+              
+              <button type="button" class="service-card active" data-service="Medical appointment ride" data-price="120">
+                <div class="service-card-icon">🏥</div>
+                <div class="service-card-info">
+                  <h3>Medical Appt Ride</h3>
+                  <p>Standard transport to clinics, therapy, or diagnostics.</p>
+                </div>
+              </button>
+              
+              <button type="button" class="service-card" data-service="Ride only: mobility assistance" data-price="135">
+                <div class="service-card-icon">♿</div>
+                <div class="service-card-info">
+                  <h3>Mobility / Wheelchair</h3>
+                  <p>Equipped vehicle with ramp/lift and secure lockings.</p>
+                </div>
+              </button>
+
+              <button type="button" class="service-card" data-service="Legal or deposition ride" data-price="145">
+                <div class="service-card-icon">⚖️</div>
+                <div class="service-card-info">
+                  <h3>Legal & Deposition</h3>
+                  <p>Coordinated timelines for critical administrative tasks.</p>
+                </div>
+              </button>
+              
+              <button type="button" class="service-card" data-service="Ride + appointment support" data-price="175">
+                <div class="service-card-icon">🤝</div>
+                <div class="service-card-info">
+                  <h3>Appointment Escort</h3>
+                  <p>Driver waits and provides navigation support inside clinic.</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Passenger Assistance Selection -->
+          <div class="passenger-needs-container">
+            <span class="field-title">Special Passenger Needs (Select All That Apply)</span>
+            
+            <input type="hidden" name="passenger" id="selectedPassengerNeeds" value="1 passenger">
+            
+            <div class="needs-chips">
+              <button type="button" class="need-chip active" data-need="1 passenger">1 Passenger</button>
+              <button type="button" class="need-chip" data-need="Passenger + escort">Plus Escort / Companion</button>
+              <button type="button" class="need-chip" data-need="Wheelchair passenger">Needs Wheelchair Lift</button>
+              <button type="button" class="need-chip" data-need="Needs mobility assistance">Needs Walker/Walker Stow</button>
+              <button type="button" class="need-chip" data-need="Spanish-speaking driver requested">Spanish-Speaking Driver</button>
+              <button type="button" class="need-chip" data-need="Language support to confirm">Additional Language Interpreter</button>
+            </div>
+          </div>
+
+          <!-- Advanced/Case Information Container -->
+          <div class="advanced-info-container">
+            <button class="advanced-toggle" type="button" id="detailsToggle">
+              <span>Add Case Details (Claim Numbers, Case Manager, Notes)</span>
+              <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            
+            <div class="advanced-fields" id="expandedFields" hidden>
+              <div class="booking-grid">
+                <div class="form-group">
+                  <label for="input-claim">Claim / Case Reference ID</label>
+                  <div class="input-wrapper">
+                    <input id="input-claim" name="claim" placeholder="e.g., WC-55829-AZ">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="input-employer">Employer / Clinic Coordinator Name</label>
+                  <div class="input-wrapper">
+                    <input id="input-employer" name="coordinator" placeholder="e.g., Jane Smith, RN">
+                  </div>
+                </div>
+                <div class="form-group wide-field">
+                  <label for="input-notes">Special Coordination Notes & Instructions</label>
+                  <div class="input-wrapper">
+                    <textarea id="input-notes" name="notes" rows="3" placeholder="Provide details on gate codes, specific pickup points, therapist schedules, post-surgical details, or preferred languages."></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Actions -->
+          <div class="form-footer">
+            <p class="secure-checkout-notice" id="statusText">
+              Case details will be transmitted to our dispatch agents. We will contact you to finalize billing credentials and scheduling details.
+            </p>
+            <button class="button button-primary button-submit" type="submit" id="submitBtn">
+              <span id="submitLabel">Request Booking Confirmation</span>
+              <svg class="submit-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview" id="services" aria-labelledby="services-title">
+      <div class="section-container">
+        <div class="section-intro">
+          <span class="intro-badge">Our Solutions</span>
+          <h2 id="services-title">Specialized Rides Built Around Medical Access</h2>
+          <p>We coordinate travel logistics so patients can focus on healing. Our NEMT services are built specifically to satisfy the strict requirements of workers' compensation claims.</p>
+        </div>
+        
+        <div class="services-cards-deck">
+          <article class="service-card-full">
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"></path><path d="M12 11V7"></path><path d="M12 17v-3"></path><path d="M8 11h8"></path></svg>
+            </div>
+            <h3>Workers' Comp Specialization</h3>
+            <p>Direct billing, claims documentation, and mileage audits prepared specifically for adjusters and case managers. Zero out-of-pocket costs for approved patients.</p>
+          </article>
+          
+          <article class="service-card-full">
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline><path d="M12 2a15.3 15.3 0 0 1 4 10l-4 4"></path></svg>
+            </div>
+            <h3>Therapy & Dialysis Runs</h3>
+            <p>Pre-scheduled recurring transport plans. We secure the same drivers and timetables for multi-week physical therapy, oncology, or rehabilitation regimens.</p>
+          </article>
+
+          <article class="service-card-full">
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <h3>IME & Deposition Transport</h3>
+            <p>Timely arrival guarantees for critical Independent Medical Examinations (IMEs) and legal depositions, complete with status notifications to referring law firms.</p>
+          </article>
+
+          <article class="service-card-full">
+            <div class="card-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+            </div>
+            <h3>Discharge Coordination</h3>
+            <p>Post-surgical or post-discharge pickup, ensuring proper wheelchair stowage, prescription stopovers, and handoffs directly to caretakers at the destination.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audiences Section -->
+    <section class="audiences-section" id="who" aria-labelledby="audiences-title">
+      <div class="section-container">
+        <h2 id="audiences-title">Aligning the Entire Care Team</h2>
+        <p class="audiences-intro">Every medical trip impacts multiple stakeholders. Ramos coordinates with everyone involved to ensure a seamless service loop.</p>
+        
+        <div class="audiences-grid">
+          <div class="audience-pane">
+            <span class="pane-icon">👤</span>
+            <h3>Injured Workers</h3>
+            <p>Patient-first care. Door-to-door loading support, real-time driver ETA SMS alerts, and professional drivers who speak English and Spanish.</p>
+          </div>
+          <div class="audience-pane">
+            <span class="pane-icon">📋</span>
+            <h3>Case Managers</h3>
+            <p>Hassle-free bookings, simple schedule templates, recurring ride calendars, and proactive notifications when appointments change.</p>
+          </div>
+          <div class="audience-pane">
+            <span class="pane-icon">💰</span>
+            <h3>Claims Adjusters</h3>
+            <p>Automatic mileage tracking, standardized fee structures, clear invoice documentation, and no billing surprises.</p>
+          </div>
+          <div class="audience-pane">
+            <span class="pane-icon">🏥</span>
+            <h3>Medical Clinics</h3>
+            <p>Reduces no-shows. Clean, predictable drop-off/pickup coordination for physical therapy and specialized surgical departments.</p>
+          </div>
+          <div class="audience-pane">
+            <span class="pane-icon">⚖️</span>
+            <h3>Attorneys & Law Firms</h3>
+            <p>Reliable client transport to defense examinations (IMEs/QMEs), depositions, hearings, and translation coordinate services.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Dispatch Widget -->
+    <section class="dispatch-section" id="dispatch-sim" aria-labelledby="dispatch-title">
+      <div class="section-container">
+        <div class="dispatch-intro">
+          <span class="intro-badge">Technology in Action</span>
+          <h2 id="dispatch-title">Digital Coordination Dashboard</h2>
+          <p>Experience how our dispatch agents monitor trip progresses, assign vehicles, and capture metadata for claim reports in real time.</p>
+        </div>
+
+        <div class="dispatch-widget">
+          <!-- Widget Header -->
+          <div class="widget-header">
+            <div class="widget-title-group">
+              <span class="pulse-indicator"></span>
+              <h3>Ramos Dispatch Console</h3>
+              <span class="system-status">System: Online</span>
+            </div>
+            
+            <button class="button button-accent" id="simDispatchBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="sim-play-icon"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              <span>Simulate Trip Dispatch</span>
+            </button>
+          </div>
+
+          <!-- Widget Grid -->
+          <div class="widget-layout">
+            <!-- Active Rides Table -->
+            <div class="widget-active-rides">
+              <h4 class="widget-sec-title">Active Fleet Monitor</h4>
+              
+              <div class="rides-list" id="ridesList">
+                <!-- Trip 1 -->
+                <div class="ride-row" id="ride-1">
+                  <div class="ride-meta">
+                    <span class="ride-claim">Claim #WC-2841</span>
+                    <span class="ride-type">Therapy Session</span>
+                  </div>
+                  <div class="ride-addresses">
+                    <span class="address-pick">Pickup: 1420 N. Granite Ave</span>
+                    <span class="address-drop">Drop-off: Core Rehab Clinic</span>
+                  </div>
+                  <div class="ride-progress-group">
+                    <div class="ride-progress-bar-container">
+                      <div class="ride-progress-bar" id="bar-1" style="width: 45%;"></div>
+                    </div>
+                    <span class="ride-progress-label" id="label-progress-1">45% Complete</span>
+                  </div>
+                  <div class="ride-footer">
+                    <span class="ride-status status-active" id="status-1">En Route to Drop-off</span>
+                    <span class="ride-eta" id="eta-1">ETA: 6 mins</span>
+                  </div>
+                </div>
+
+                <!-- Trip 2 -->
+                <div class="ride-row" id="ride-2">
+                  <div class="ride-meta">
+                    <span class="ride-claim">Claim #IME-7782</span>
+                    <span class="ride-type">Specialist Evaluation</span>
+                  </div>
+                  <div class="ride-addresses">
+                    <span class="address-pick">Pickup: 884 E. Horizon Blvd</span>
+                    <span class="address-drop">Drop-off: Apex IME Diagnostics</span>
+                  </div>
+                  <div class="ride-progress-group">
+                    <div class="ride-progress-bar-container">
+                      <div class="ride-progress-bar" id="bar-2" style="width: 10%;"></div>
+                    </div>
+                    <span class="ride-progress-label" id="label-progress-2">10% Complete</span>
+                  </div>
+                  <div class="ride-footer">
+                    <span class="ride-status status-pending" id="status-2">Driver Dispatched</span>
+                    <span class="ride-eta" id="eta-2">ETA: 14 mins</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dispatch Event Logs -->
+            <div class="widget-logs">
+              <h4 class="widget-sec-title">System Activity Logs</h4>
+              <div class="logs-container" id="logsContainer">
+                <div class="log-entry log-system">
+                  <span class="log-time">09:00:02</span>
+                  <span class="log-text">Ramos Dispatch system loaded. Active connection secure.</span>
+                </div>
+                <div class="log-entry">
+                  <span class="log-time">09:12:45</span>
+                  <span class="log-text">Driver #4 (Hector M.) confirmed vehicle sanitization.</span>
+                </div>
+                <div class="log-entry">
+                  <span class="log-time">09:15:30</span>
+                  <span class="log-text">Ride initialized: Claim #WC-2841 is moving.</span>
+                </div>
+                <div class="log-entry">
+                  <span class="log-time">09:20:12</span>
+                  <span class="log-text">Ride initialized: Claim #IME-7782 driver checked in.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Coverage Map Section -->
+    <section class="coverage-section" id="coverage" aria-labelledby="coverage-title">
+      <div class="section-container">
+        <div class="coverage-layout">
+          <div class="coverage-text-pane">
+            <span class="intro-badge">Our Territory</span>
+            <h2 id="coverage-title">Reliable Service Across the Southwest Region</h2>
+            <p>Our fleet operates throughout the major medical corridors. Hover over the regions on the interactive map to see active NEMT driver density and coverage status.</p>
+            
+            <div class="coverage-regions-legend">
+              <div class="legend-item" data-region="central">
+                <span class="legend-color central-color"></span>
+                <div class="legend-desc">
+                  <strong>Central Medical Core</strong>
+                  <span>High density · 48 drivers active</span>
+                </div>
+              </div>
+              <div class="legend-item" data-region="north">
+                <span class="legend-color north-color"></span>
+                <div class="legend-desc">
+                  <strong>Northern Outpatient District</strong>
+                  <span>Standard density · 24 drivers active</span>
+                </div>
+              </div>
+              <div class="legend-item" data-region="coast">
+                <span class="legend-color coast-color"></span>
+                <div class="legend-desc">
+                  <strong>Western Recovery Belt</strong>
+                  <span>Medium density · 32 drivers active</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="coverage-map-pane">
+            <div class="map-tooltip" id="mapTooltip">Hover over a region</div>
+            <div class="map-svg-wrapper">
+              <svg viewBox="0 0 500 400" class="coverage-map-svg" id="coverageMapSvg">
+                <!-- Region A (Central) -->
+                <path d="M150 150 L350 150 L350 300 L150 300 Z" class="map-region central-region" data-region-name="Central Medical Core" data-drivers="48" data-status="Optimal Coverage" fill="rgba(59, 130, 246, 0.15)" stroke="#3b82f6" stroke-width="2" />
+                
+                <!-- Region B (North) -->
+                <path d="M100 50 L400 50 L350 150 L150 150 Z" class="map-region north-region" data-region-name="Northern Outpatient District" data-drivers="24" data-status="Normal Service" fill="rgba(16, 185, 129, 0.15)" stroke="#10b981" stroke-width="2" />
+                
+                <!-- Region C (Coast) -->
+                <path d="M50 150 L150 150 L150 300 L100 350 L50 300 Z" class="map-region coast-region" data-region-name="Western Recovery Belt" data-drivers="32" data-status="Expanding Coverage" fill="rgba(245, 158, 11, 0.15)" stroke="#f59e0b" stroke-width="2" />
+                
+                <!-- Map Pulse Markers -->
+                <!-- Central Pulse -->
+                <g class="pulse-marker" transform="translate(250, 220)">
+                  <circle r="15" class="pulse-ring central-ring" />
+                  <circle r="6" class="pulse-dot central-dot" />
+                </g>
+                
+                <!-- North Pulse -->
+                <g class="pulse-marker" transform="translate(260, 100)">
+                  <circle r="15" class="pulse-ring north-ring" />
+                  <circle r="6" class="pulse-dot north-dot" />
+                </g>
+
+                <!-- Coast Pulse -->
+                <g class="pulse-marker" transform="translate(100, 230)">
+                  <circle r="15" class="pulse-ring coast-ring" />
+                  <circle r="6" class="pulse-dot coast-dot" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (Accordion) -->
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="section-container">
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+        <p class="faq-subtitle">Everything you need to know about our workers' comp transportation loops.</p>
+        
+        <div class="faq-accordion">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>How are rides billed for Workers' Comp claims?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-content">
+              <p>We bill insurance adjusters, claims coordinators, and authorized employers directly. Once an authorization is recorded in our database, we handle all invoice generation, distance verification, and reporting, with zero out-of-pocket costs to the injured worker.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Do you accommodate wheelchairs or walkers?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-content">
+              <p>Yes. Our fleet includes specialized ADA-accessible vehicles fitted with rear/side entry wheelchair ramps, security locking ties, and low step thresholds. Simply select "Mobility / Wheelchair" when requesting a service card on the booking form.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>How do you handle recurring scheduling (e.g. 6 weeks of physical therapy)?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-content">
+              <p>Our scheduling team specialized in multi-week therapy schedules. You can specify recurring parameters in the advanced notes field, and we will build a dedicated scheduling ledger, lock in driver slots, and verify all appointments in advance.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>What languages do your drivers support?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-content">
+              <p>We have a high density of bilingual English and Spanish-speaking drivers. If your patient requires a Spanish speaker or specific language coordination, you can select it on the booking form needs list, and our routing engine will prioritize matching with matching drivers.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+      <div class="section-container final-cta-container">
+        <h2>Ready to Coordinate a Ride?</h2>
+        <p>Submit details on our web portal, estimate the costs, and let Ramos orchestrate the trip logistics.</p>
+        <a class="button button-accent button-lg" href="#book">Go to Booking Form</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="section-container footer-container">
+      <div class="footer-brand-info">
+        <a class="brand footer-brand" href="#top">
+          <div class="brand-mark">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5">
+              <circle cx="16" cy="16" r="13" />
+              <path d="M12 16h8M16 12v8" stroke-linecap="round"/>
+              <path d="M7 16l3-3 3 3-3 3zm12 0l3-3 3 3-3 3z" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">RAMOS</span>
+            <span class="brand-sub">Transportation</span>
+          </div>
+        </a>
+        <p class="footer-desc">Professional NEMT solutions engineered for claims compliance, patient comfort, and reliable medical transit logistics.</p>
+      </div>
+      
+      <div class="footer-links-group">
+        <h4>Contact & Operations</h4>
+        <a href="mailto:info@ramosits.com">info@ramosits.com</a>
+        <a href="tel:+18884636882">(888) 463-6882</a>
+        <p class="footer-time">Dispatch hours: 6:00 AM - 8:00 PM MST</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ramos Transportation. All rights reserved. Demo preview version.</p>
+    </div>
+  </footer>
+
+  <!-- Confirmation Dialog -->
+  <dialog class="confirmation-dialog" id="confirmationDialog">
+    <div class="dialog-icon">✓</div>
+    <h2>Booking Request Received</h2>
+    <p id="confirmationMessage"></p>
+    <button class="button button-primary" id="closeDialog" type="button">Done</button>
+  </dialog>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

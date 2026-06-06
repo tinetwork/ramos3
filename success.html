@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Confirmed | Ramos Transportation</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .success-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      position: relative;
+    }
+    
+    .success-card {
+      background: var(--bg-surface-glass);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-light);
+      border-radius: 24px;
+      padding: clamp(24px, 5vw, 54px);
+      width: 100%;
+      max-width: 640px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .success-icon-badge {
+      width: 72px;
+      height: 72px;
+      background: var(--accent-secondary-glow);
+      color: var(--accent-secondary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 38px;
+      font-weight: 800;
+      margin: 0 auto 24px;
+      box-shadow: 0 0 20px var(--accent-secondary-glow);
+    }
+    
+    .success-card h1 {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    
+    .success-card > p {
+      color: var(--text-muted);
+      font-size: 16px;
+      margin-bottom: 32px;
+    }
+    
+    .details-box {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 24px;
+      text-align: left;
+      margin-bottom: 36px;
+    }
+    
+    .details-box h2 {
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border-light);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media(max-width: 480px) {
+      .details-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    .detail-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .detail-item span:first-child {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.5px;
+    }
+    .detail-item span:last-child {
+      font-weight: 600;
+      font-size: 14px;
+    }
+    
+    .detail-wide {
+      grid-column: 1 / -1;
+    }
+    
+    .success-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body class="success-page">
+  <div class="success-card">
+    <div class="success-icon-badge">✓</div>
+    <h1>Ride Request Dispatched</h1>
+    <p>We have received your medical transportation details. Our scheduling coordinates are reviewing credentials and dispatching drivers.</p>
+    
+    <div class="details-box" id="detailsBox" style="display: none;">
+      <h2>Booking Summary</h2>
+      <div class="details-grid">
+        <div class="detail-item">
+          <span>Booking ID</span>
+          <span id="summaryId">-</span>
+        </div>
+        <div class="detail-item">
+          <span>Estimated Fare</span>
+          <span id="summaryFare">-</span>
+        </div>
+        <div class="detail-item">
+          <span>Pickup Time</span>
+          <span id="summarySchedule">-</span>
+        </div>
+        <div class="detail-item">
+          <span>Service Type</span>
+          <span id="summaryService">-</span>
+        </div>
+        <div class="detail-item detail-wide">
+          <span>Pickup Address</span>
+          <span id="summaryPickup">-</span>
+        </div>
+        <div class="detail-item detail-wide">
+          <span>Drop-off Address</span>
+          <span id="summaryDropoff">-</span>
+        </div>
+        <div class="detail-item detail-wide">
+          <span>Special Needs</span>
+          <span id="summaryNeeds">-</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="success-actions">
+      <a href="index.html" class="button button-primary">Book Another Ride</a>
+      <a href="index.html#dispatch-sim" class="button button-secondary">Monitor Live Dispatch</a>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Sync Theme
+      const savedTheme = localStorage.getItem("ramos-theme");
+      if (savedTheme === "dark") {
+        document.body.classList.add("dark-theme");
+      }
+      
+      // Load booking data from localStorage
+      const bookingStr = localStorage.getItem("ramos-nemt-booking");
+      if (bookingStr) {
+        try {
+          const booking = JSON.parse(bookingStr);
+          document.getElementById("summaryId").textContent = booking.bookingId || "-";
+          document.getElementById("summaryFare").textContent = booking.estimate || "-";
+          document.getElementById("summarySchedule").textContent = `${booking.date} at ${booking.time}`;
+          document.getElementById("summaryService").textContent = booking.service || "-";
+          document.getElementById("summaryPickup").textContent = booking.pickup || "-";
+          document.getElementById("summaryDropoff").textContent = booking.dropoff || "-";
+          document.getElementById("summaryNeeds").textContent = booking.needs || "-";
+          
+          document.getElementById("detailsBox").style.display = "block";
+        } catch (e) {
+          console.error("Error loading booking details", e);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
